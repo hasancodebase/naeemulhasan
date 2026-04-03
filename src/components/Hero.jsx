@@ -8,9 +8,9 @@ const fadeUp = (delay = 0) => ({
 
 const stats = [
   { value: "10+", label: "Years in Aviation" },
-  { value: "4", label: "Live Projects" },
+  { value: "6", label: "Live Projects" },
   { value: "6/day", label: "Videos Automated" },
-  { value: "3", label: "Domains Mastered" },
+  { value: "4", label: "Skills Domains" },
 ];
 
 export default function Hero() {
