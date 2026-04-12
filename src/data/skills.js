@@ -20,8 +20,8 @@ export const skillGroups = [
     skills: ["Power BI", "Excel", "R", "Pandas", "Data Visualization", "Google Sheets API"],
   },
   {
-    category: "Aviation & Operations",
-    icon: "✈️",
-    skills: ["Flight Dispatch", "OCC Management", "METAR/TAF", "Aviation Weather", "Disruption Handling", "Avionics"],
+    category: "Operations & Systems",
+    icon: "⚡",
+    skills: ["Real-Time Decision Making", "Mission-Critical Systems", "Complex Data Interpretation", "Risk Assessment", "Process Automation", "Systems Architecture"],
   },
 ];

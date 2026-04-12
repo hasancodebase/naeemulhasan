@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 
 const highlights = [
-  { icon: "✈️", label: "10+ Years", desc: "Airline OCC Manager & Flight Dispatcher" },
+  { icon: "⚡", label: "10+ Years", desc: "Mission-Critical Operations & Systems Thinking" },
   { icon: "🎓", label: "MSc Mathematics", desc: "Analytical & problem-solving foundation" },
   { icon: "📋", label: "MPA in HRM", desc: "Management & organizational expertise" },
-  { icon: "🔧", label: "Avionics", desc: "3 years hands-on technical apprenticeship" },
+  { icon: "🔧", label: "Technical Training", desc: "3 years hands-on systems apprenticeship" },
 ];
 
 export default function About() {
@@ -25,20 +25,20 @@ export default function About() {
               <span className="text-electric-400">that barely exists.</span>
             </h2>
             <div className="space-y-5 font-body text-slate-400 text-lg leading-relaxed">
-              <p>I'm an <span className="text-white font-medium">Airline OCC Manager</span> from
-                Karachi with 10+ years of real-time operational decision-making —
-                the kind of thinking forged under pressure, not learned from a course.</p>
-              <p>Underneath that, I'm a <span className="text-white font-medium">full-stack developer
-                and AI automation builder</span> — shipping production systems in Python,
-                React, and the MERN stack daily.</p>
-              <p>My biggest edge? <span className="text-electric-400 font-medium">Automation mindset.</span> I
-                don't just solve problems — I build systems that solve problems repeatedly,
-                at scale, while you sleep.</p>
+              <p>
+                I bring <span className="text-white font-medium">10+ years of mission-critical operations experience</span> — managing complex real-time systems where failures are not an option. That operational mindset directly powers how I architect automation systems.
+              </p>
+              <p>
+                Underneath that, I'm a <span className="text-white font-medium">full-stack developer and AI automation builder</span> — shipping production systems in Python, React, and the MERN stack daily.
+              </p>
+              <p>
+                My biggest edge? <span className="text-electric-400 font-medium">Automation mindset.</span> I don't just solve problems — I build systems that solve problems repeatedly, at scale, efficiently.
+              </p>
             </div>
             <div className="mt-8 p-4 rounded-r"
               style={{borderLeft: '2px solid #00d4ff', background: 'rgba(0,212,255,0.05)'}}>
               <p className="font-mono text-sm text-electric-400 leading-relaxed">
-                "Aviation expert who also builds AI systems — that combination barely exists anywhere in the world."
+                "Operations expert turned AI developer — I build systems with the precision of mission-critical environments."
               </p>
             </div>
           </motion.div>
